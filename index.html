@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sona Sano — Медична клініка</title>
+    <meta name="desc" content="Найбільш доступна приватна клініка Львова. Працюємо цілодобово, гарантуємо швидкий та зручний запис.">
+    <link href="https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&family=Forum&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- шапка -->
+    <header>
+        
+        <div class="container header-inner">
+            <a href="#"><img src="img/logo.svg" width="118" height="56" alt="logo"></a>
+            
+            <nav>
+                <input type="checkbox" id="menu-toggle" class="visually-hidden">
+                <label for="menu-toggle" class="menu-btn" aria-label="Відкрити меню">
+                    <i class="fa-solid fa-bars"></i>
+                </label>
+
+                <ul class="nav-menu">
+                    <li><a href="#">Напрями</a></li>
+                    <li><label for="prices-modal-toggle" class="nav-modal-trigger">Ціни</label></li>
+                    <li><a href="#">Блог</a></li>
+                    <li><a href="#">Співпраця</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-contacts">
+                <a href="tel:+380965645654" class="phone-link">+38 (096)-564-56-54</a>
+                <label for="booking-modal-toggle" class="btn" style="font-size: 20px;">Записатися</label>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- hero -->
+        <section class="hero">
+            <div class="hero-banner">
+                <video class="hero-bg-video" autoplay loop muted playsinline poster="img/herobg.webp" aria-hidden="true">
+                    <source src="video/hero-bg.mp4" type="video/mp4">
+                </video>
+                <div class="hero-video-scrim" aria-hidden="true"></div>
+
+                <div class="hero-collage">
+                    <div class="collage-col">
+                        <img src="img/hero1.webp" class="collage-img img-sm" width="170" height="250" alt="doctor1">
+                        <img src="img/hero2.webp" class="collage-img img-sm" width="170" height="250" alt="doctor2">
+                    </div>
+                    <div class="collage-col">
+                        <img src="img/hero3.webp" class="collage-img img-lg" width="400" height="516" alt="doctor3">
+                    </div>
+                </div>
+
+                <div class="hero-content">
+                    <h1 class="hero-title">Здоров’я та спокій, доступні завжди.</h1>
+                    <p class="hero-desc">Ми вважаємо, що медицина повинна бути доступна у будь-який час та у найвищій якості. Саме тому ми пропонуємо свої послуги цілодобово.<br><br><br><br><br></p>
+                    <label for="booking-modal-toggle" class="btn hero-btn">Записатися на прийом</label>
+                </div>
+            </div>
+        </section>
+
+        <!-- напрями -->
+        <section class="services">
+            <div class="section-header">
+                <h2 class="section-title">Напрями</h2>
+                <p class="section-subtitle">В якій галузі вам потрібна допомога?</p>
+            </div>
+
+            <div class="services-grid">
+                <a href="#" class="service-card">
+                    <img loading="lazy" src="img/service1.webp" width="442" height="260" alt="Загальна медицина">
+                    <div class="service-overlay"></div>
+                    <span class="service-title">Загальна медицина</span>
+                </a>
+                <a href="#" class="service-card">
+                    <img loading="lazy" src="img/service2.webp" width="442" height="260" alt="Діагностика">
+                    <div class="service-overlay"></div>
+                    <span class="service-title">Діагностика</span>
+                </a>
+                <a href="#" class="service-card">
+                    <img loading="lazy" src="img/service3.webp" width="442" height="260" alt="Реабілітація">
+                    <div class="service-overlay"></div>
+                    <span class="service-title">Реабілітація</span>
+                </a>
+                <a href="#" class="service-card">
+                    <img loading="lazy" src="img/service4.webp" width="442" height="260" alt="Урогінекологія">
+                    <div class="service-overlay"></div>
+                    <span class="service-title">Урогінекологія</span>
+                </a>
+                <a href="#" class="service-card">
+                    <img loading="lazy" src="img/service5.webp" width="442" height="260" alt="Педіатрія">
+                    <div class="service-overlay"></div>
+                    <span class="service-title">Педіатрія</span>
+                </a>
+                <a href="#" class="service-card">
+                    <img loading="lazy" src="img/service6.webp" width="442" height="260" alt="Інші напрями">
+                    <div class="service-overlay"></div>
+                    <span class="service-title">Інші напрями</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- команда -->
+        <section class="team">
+            <div class="team-header-row">
+                <h2 class="section-title">Наша команда</h2>
+                <p class="section-subtitle">Раді запропонувати вам наших найкращих лікарів з різних галузей.</p>
+            </div>
+
+            <div class="team-grid">
+                <article class="doctor-card">
+                    <div class="doctor-img-wrap">
+                        <img loading="lazy" src="img/team1.webp" width="500" height="320" alt="Олена Блажко">
+                    </div>
+                    <div class="doctor-info">
+                        <div>
+                            <h3 class="doctor-name">Олена Блажко</h3>
+                            <p class="doctor-spec">Сімейний лікар</p>
+                        </div>
+                        <a href="#" class="btn doctor-details-btn">Детальніше</a>
+                    </div>
+                </article>
+
+                <article class="doctor-card">
+                    <div class="doctor-img-wrap">
+                        <img loading="lazy" src="img/team2.webp" width="500" height="320" alt="Анна-Марія Кулішовська">
+                    </div>
+                    <div class="doctor-info">
+                        <div>
+                            <h3 class="doctor-name">Анна-Марія Кулішовська</h3>
+                            <p class="doctor-spec">Дитячий та дорослий офтальмолог</p>
+                        </div>
+                        <a href="#" class="btn doctor-details-btn">Детальніше</a>
+                    </div>
+                </article>
+
+                <article class="doctor-card">
+                    <div class="doctor-img-wrap">
+                        <img loading="lazy" src="img/team3.webp" width="410" height="320" alt="Максим Березенко">
+                    </div>
+                    <div class="doctor-info">
+                        <div>
+                            <h3 class="doctor-name">Максим Березенко</h3>
+                            <p class="doctor-spec">Уролог</p>
+                        </div>
+                        <a href="#" class="btn doctor-details-btn">Детальніше</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="team-pagination">
+                <div class="pagination-bar"></div>
+            </div>
+        </section>
+        
+        <!-- пакети послуг -->
+        <section class="packages" id="packages">
+            <div class="section-header">
+                <h2 class="section-title">Пакети обстежень</h2>
+                <p class="section-subtitle">Комплексні програми зі знижкою 10% від вартості окремих послуг</p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- пакет 1 -->
+                <article class="package-card">
+                    <div class="package-head">
+                        <h3 class="package-title">Базовий чек-ап</h3>
+                        <p class="package-desc">Швидка перевірка ключових показників здоров’я за один візит</p>
+                    </div>
+
+                    <ul class="package-list">
+                        <li><i class="fa-solid fa-check"></i> Консультація сімейного лікаря</li>
+                        <li><i class="fa-solid fa-check"></i> Загальний аналіз крові</li>
+                        <li><i class="fa-solid fa-check"></i> Базова діагностика (ЕКГ або УЗД)</li>
+                    </ul>
+
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="package-price-old">2 250 грн</span>
+                            <span class="package-price-current">2 025 грн</span>
+                        </div>
+                        <label for="booking-modal-toggle" class="btn btn--outline package-btn" tabindex="0" role="button">Обрати пакет</label>
+                    </div>
+                </article>
+
+                <!-- пакет 2 (найпопулярніший) -->
+                <article class="package-card package-card--popular">
+                    <span class="package-badge package-badge--top">Найпопулярніший</span>
+
+                    <div class="package-head">
+                        <h3 class="package-title">Повний аналіз крові</h3>
+                        <p class="package-desc">Хіт серед пацієнтів: детальний скринінг організму та дефіцитів</p>
+                    </div>
+
+                    <ul class="package-list">
+                        <li><i class="fa-solid fa-check"></i> Розгорнутий загальний аналіз крові</li>
+                        <li><i class="fa-solid fa-check"></i> Функція нирок (креатинін, сечовина)</li>
+                        <li><i class="fa-solid fa-check"></i> Робота щитоподібної залози</li>
+                        <li><i class="fa-solid fa-check"></i> Комплексний аналіз вітамінів (D, B12)</li>
+                    </ul>
+
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="package-price-old">3 630 грн</span>
+                            <span class="package-price-current">3 265 грн</span>
+                        </div>
+                        <label for="booking-modal-toggle" class="btn btn--gradient package-btn" tabindex="0" role="button">Обрати пакет</label>
+                    </div>
+                </article>
+
+                <!-- пакет 3 -->
+                <article class="package-card">
+                    <div class="package-head">
+                        <h3 class="package-title">Стовідсоткове обстеження</h3>
+                        <p class="package-desc">Максимальний контроль здоров’я з консультаціями спеціалістів</p>
+                    </div>
+
+                    <ul class="package-list">
+                        <li><i class="fa-solid fa-check"></i> Сімейний та вузьконаправлений лікар</li>
+                        <li><i class="fa-solid fa-check"></i> Комплексна апаратна діагностика</li>
+                        <li><i class="fa-solid fa-check"></i> Загальний аналіз крові та ниркові проби</li>
+                        <li><i class="fa-solid fa-check"></i> Панель щитоподібної залози та вітаміни</li>
+                    </ul>
+
+                    <div class="package-footer">
+                        <div class="package-price">
+                            <span class="package-price-old">6 590 грн</span>
+                            <span class="package-price-current">5 930 грн</span>
+                        </div>
+                        <label for="booking-modal-toggle" class="btn btn--primary package-btn" tabindex="0" role="button">Обрати пакет</label>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- відгуки -->
+        <section class="reviews">
+            <div class="section-header">
+                <h2 class="section-title">Відгуки</h2>
+                <p class="section-subtitle">З гордістю ділимось відгуками від задоволених клієнтів</p>
+            </div>
+
+            <div class="reviews-nav-arrows" style="justify-content: center; margin-bottom: 16px;">
+                <i class="fa-solid fa-chevron-up"></i>
+            </div>
+
+            <div class="reviews-container">
+                <div class="review-card">
+                    <div class="review-avatar avatar-pink">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-header-info">
+                            <div>
+                                <span class="reviewer-name">Елеонора Госпожа</span>
+                                <span class="reviewer-context">про уролога Зеновій Блаженський</span>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="review-text">Чоловік був задоволений. Дякую.</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-avatar avatar-peach">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-header-info">
+                            <div>
+                                <span class="reviewer-name">Богдан Чинуша</span>
+                                <span class="reviewer-context">про сімейного лікаря Олена Блажко</span>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="review-text">приємна жінка з хорошим почуттям гумору. завжди комфортно на її прийомах.</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-avatar avatar-green">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div class="review-content">
+                        <div class="review-header-info">
+                            <div>
+                                <span class="reviewer-name">Мирослава Жидковська</span>
+                                <span class="reviewer-context">про ендокринолога Рената Сискова</span>
+                            </div>
+                            <div class="rating-stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="review-text">Спочатку глянула на аналізи - пояла шо мені дали кайфіну гущу. А потім все пояснили як розумово відсталій. 10 гормонів з 10.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-nav-arrows" style="justify-content: center; margin-top: 16px;">
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- підвал -->
+    <footer>
+        <div class="container footer-inner">
+            <div class="map-wrapper">
+                <img loading="lazy" src="img/map.webp" width="1000" height="600" alt="Карта розташування">
+                <div class="map-pin">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+            </div>
+
+            <div class="footer-contacts">
+                <h2 class="footer-title">Де нас знайти?</h2>
+                
+                <div class="contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div class="contact-details-list">
+                        <span>вул. Метерологічна, 3</span>
+                        <span>вул. Івана Котляревського, 24</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div class="contact-details-list">
+                        <span>+38 (096)-564-56-54</span>
+                        <span>+38 (066)-643-56-54</span>
+                        <span>+38 (063)-063-56-54</span>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>sonasano.lviv@gmail.com</span>
+                </div>
+
+                <div class="social-icons">
+                    <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" class="social-icon"><i class="fa-brands fa-viber"></i></a>
+                </div>
+
+                <label for="booking-modal-toggle" class="btn footer-btn">Записатися на прийом</label>
+            </div>
+        </div>
+    </footer>
+    <!-- форма -->
+<input type="checkbox" id="booking-modal-toggle" class="visually-hidden">
+
+<div class="modal-overlay booking-modal-overlay">
+    <label for="booking-modal-toggle" class="modal-backdrop" aria-label="Закрити вікно"></label>
+
+    <div class="booking-modal" role="dialog" aria-labelledby="booking-title">
+        <form action="https://formspree.io/f/xdegqbpb" method="POST" class="booking-form">
+            <fieldset class="booking-fieldset">
+                <legend id="booking-title" class="booking-legend">Запис на прийом</legend>
+
+                <div class="form-columns">
+                    <div class="form-col">
+                        <div class="form-group">
+                            <label for="patient-surname" class="form-label">Прізвище</label>
+                            <input type="text" id="patient-surname" name="patient_surname" class="form-control" placeholder="Василишин" pattern="[А-Яа-яІіЇїЄєҐґA-Za-z'\-\s]+" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="patient-name" class="form-label">Ім’я</label>
+                            <input type="text" id="patient-name" name="patient_name" class="form-control" placeholder="Дмитро" pattern="[А-Яа-яІіЇїЄєҐґA-Za-z'\-\s]+" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="patient-phone" class="form-label">Номер телефону</label>
+                            <input type="tel" id="patient-phone" name="patient_phone" class="form-control" placeholder="+38(000)-000-00-00" pattern="[\+0-9\(\)\-\s]{10,20}"required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clinic-address" class="form-label">Адреса</label>
+                            <select id="clinic-address" name="clinic_address" class="form-control form-select" required>
+                                <option value="" disabled selected>Обрати...</option>
+                                <option value="meterologichna">вул. Метерологічна, 3</option>
+                                <option value="kotlyarevskogo">вул. Івана Котляревського, 24</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-col">
+                        <div class="form-group">
+                            <label for="service-select" class="form-label">Напрям</label>
+                            <select id="service-select" name="service" class="form-control form-select" required>
+                                <option value="" disabled selected>Обрати...</option>
+                                <option value="general">Загальна медицина</option>
+                                <option value="diagnostics">Діагностика</option>
+                                <option value="rehab">Реабілітація</option>
+                                <option value="urogynecology">Урогінекологія</option>
+                                <option value="pediatrics">Педіатрія</option>
+                                <option value="other">Інші напрями</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="doctor-select" class="form-label">Лікар</label>
+                            <select id="doctor-select" name="doctor" class="form-control form-select" required>
+                                <option value="" disabled selected>Обрати...</option>
+                                <option value="blazhko">Олена Блажко</option>
+                                <option value="kulishovska">Анна-Марія Кулішовська</option>
+                                <option value="berezenko">Максим Березенко</option>
+                                <option value="blazhenskyi">Зеновій Блаженський</option>
+                                <option value="syskova">Рената Сискова</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label" id="time-group-label">Час*</span>
+                            <div class="time-grid" role="radiogroup" aria-labelledby="time-group-label">
+                                <div class="time-item">
+                                    <input type="radio" id="time-1" name="appointment_hour" value="1:00" class="visually-hidden time-radio" required>
+                                    <label for="time-1" class="time-pill">1:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-2" name="appointment_hour" value="2:00" class="visually-hidden time-radio">
+                                    <label for="time-2" class="time-pill">2:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-3" name="appointment_hour" value="3:00" class="visually-hidden time-radio">
+                                    <label for="time-3" class="time-pill">3:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-4" name="appointment_hour" value="4:00" class="visually-hidden time-radio">
+                                    <label for="time-4" class="time-pill">4:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-5" name="appointment_hour" value="5:00" class="visually-hidden time-radio">
+                                    <label for="time-5" class="time-pill">5:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-6" name="appointment_hour" value="6:00" class="visually-hidden time-radio">
+                                    <label for="time-6" class="time-pill">6:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-7" name="appointment_hour" value="7:00" class="visually-hidden time-radio">
+                                    <label for="time-7" class="time-pill">7:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-8" name="appointment_hour" value="8:00" class="visually-hidden time-radio">
+                                    <label for="time-8" class="time-pill">8:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-9" name="appointment_hour" value="9:00" class="visually-hidden time-radio">
+                                    <label for="time-9" class="time-pill">9:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-10" name="appointment_hour" value="10:00" class="visually-hidden time-radio">
+                                    <label for="time-10" class="time-pill">10:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-11" name="appointment_hour" value="11:00" class="visually-hidden time-radio">
+                                    <label for="time-11" class="time-pill">11:00</label>
+                                </div>
+                                <div class="time-item">
+                                    <input type="radio" id="time-12" name="appointment_hour" value="12:00" class="visually-hidden time-radio">
+                                    <label for="time-12" class="time-pill">12:00</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-bottom-row">
+                    <div class="consent-block">
+                        <div class="consent-row">
+                            <input type="checkbox" id="privacy-consent" name="consent" class="consent-checkbox" required>
+                            <label for="privacy-consent" class="consent-label">
+                                Погоджуюсь на обробку персональних даних, ознайомлений з Політикою конфіденційності.
+                            </label>
+                        </div>
+                        <p class="form-note">*Прийом триває до години.</p>
+                    </div>
+
+                    <div class="meridiem-group" role="radiogroup" aria-label="Частина доби">
+                        <div class="meridiem-item">
+                            <input type="radio" id="meridiem-am" name="day_period" value="ДП" class="visually-hidden time-radio" checked>
+                            <label for="meridiem-am" class="meridiem-pill">ДП</label>
+                        </div>
+                        <div class="meridiem-item">
+                            <input type="radio" id="meridiem-pm" name="day_period" value="ПП" class="visually-hidden time-radio">
+                            <label for="meridiem-pm" class="meridiem-pill">ПП</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="booking-submit-btn">Записатися</button>
+            </fieldset>
+        </form>
+    </div>
+</div>
+
+<!-- ціни -->
+<input type="checkbox" id="prices-modal-toggle" class="visually-hidden">
+
+<div class="modal-overlay prices-modal-overlay">
+    <label for="prices-modal-toggle" class="modal-backdrop" aria-label="Закрити вікно цін"></label>
+
+    <div class="prices-modal" role="dialog" aria-labelledby="prices-modal-title">
+        <div class="prices-modal-header">
+            <h2 id="prices-modal-title" class="section-title">Ціни на послуги</h2>
+            <label for="prices-modal-toggle" class="prices-close-btn" aria-label="Закрити">✕</label>
+        </div>
+
+        <div class="table-scroll-wrap prices-modal-scroll">
+            <table class="prices-table">
+                <caption class="visually-hidden">Прайс-лист на консультації, діагностику та лабораторні аналізи клініки Sona Sano</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Напрям</th>
+                        <th scope="col">Тривалість прийому</th>
+                        <th scope="col">Що входить у прийом</th>
+                        <th scope="col">Ціна</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Консультація сімейного лікаря</td>
+                        <td>45–60 хв</td>
+                        <td>Первинний огляд, план лікування, декларація</td>
+                        <td class="price-cell">900 грн</td>
+                    </tr>
+                    <tr>
+                        <td>Консультація вузьконаправленого лікаря</td>
+                        <td>45–60 хв</td>
+                        <td>Офтальмолог, уролог, ендокринолог тощо</td>
+                        <td class="price-cell">1 100 грн</td>
+                    </tr>
+                    <tr>
+                        <td>Діагностика</td>
+                        <td>30–40 хв</td>
+                        <td>УЗД, ЕКГ та базові апаратні обстеження</td>
+                        <td class="price-cell">960 грн</td>
+                    </tr>
+
+                    <tr class="table-group-row">
+                        <th colspan="4" scope="colgroup">АНАЛІЗИ — зауважте, аналізи слід здавати натщесерце</th>
+                    </tr>
+
+                    <tr class="table-subhead-row">
+                        <th scope="col">Назва аналізу</th>
+                        <th scope="col">Термін готовності</th>
+                        <th scope="col">Показники дослідження</th>
+                        <th scope="col">Ціна</th>
+                    </tr>
+
+                    <tr>
+                        <td>Загальний аналіз крові</td>
+                        <td>До 4 годин</td>
+                        <td>Розгорнутий показник + лейкоцитарна формула</td>
+                        <td class="price-cell">390 грн</td>
+                    </tr>
+                    <tr>
+                        <td>Функція нирок</td>
+                        <td>До 6 годин</td>
+                        <td>Креатинін, сечовина, сечова кислота</td>
+                        <td class="price-cell">660 грн</td>
+                    </tr>
+                    <tr>
+                        <td>Робота щитоподібної залози</td>
+                        <td>До 12 годин</td>
+                        <td>Тиреоїдна панель (ТТГ, Т3 вільний, Т4 вільний)</td>
+                        <td class="price-cell">1 020 грн</td>
+                    </tr>
+                    <tr>
+                        <td>Аналіз вітамінів</td>
+                        <td>1–2 дні</td>
+                        <td>Вітамін D (25-OH), вітамін B12, фолієва кислота</td>
+                        <td class="price-cell">1 560 грн</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+</body>
+</html>
